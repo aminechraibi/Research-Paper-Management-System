@@ -1,0 +1,6 @@
+{
+  "name": "Research Paper Management System",
+  "description": "A lightweight personal research paper and manuscript management workspace built with SQLite and custom local AI-agent REST APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
